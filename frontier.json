@@ -1,0 +1,12 @@
+{
+  "slug": "virginia-beach-audit",
+  "nodeId": "virginia-beach-audit",
+  "title": "Virginia Beach spending audit",
+  "shortLabel": "Virginia Beach audit",
+  "question": "Where does Virginia Beach's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-virginia-beach-audit",
+  "benchmarkToolsSha": null
+}
